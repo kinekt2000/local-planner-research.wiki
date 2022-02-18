@@ -1,1 +1,1 @@
-Welcome to the local-planner-research wiki!
+Local-planner-research wiki!
