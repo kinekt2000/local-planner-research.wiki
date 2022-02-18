@@ -1,3 +1,5 @@
+![roadmap image](https://github.com/kinekt2000/local-planner-research/blob/wiki_resources/roadmap.png?raw=true)
+
 |День|Месяц    |Задача|
 |----|---------|------|
 | 28 | февраля | Разработать элементарную симуляцию колесного робота (движение по заданным тракеториям) |
