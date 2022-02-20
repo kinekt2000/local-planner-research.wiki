@@ -1,4 +1,5 @@
 # Тема: Исследование алгоритмов локального планирования колесных роботов
+[Google Docs](https://docs.google.com/document/d/1QNeWRfa1GWpx56uj3MHqDUZrwkfuB5D03RJRrsyXUEo/edit?usp=sharing)
 
 ## Введение
 Объем 2 стр.
